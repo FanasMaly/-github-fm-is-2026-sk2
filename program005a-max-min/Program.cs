@@ -77,11 +77,40 @@ while(again.ToLower() == "a")
     }
 
 
-
-
-
-
     // Konec jádra algoritmu
+
+    //začátek konkrétního jádra algoritmu
+    // hledáni maxima, minima a a jejich umístení
+    int max = myRandNumbs[0]; // předpokládáme že nulty prvek v poli je maximem
+    int min = myRandNumbs[0]; // předpokládáme že nulty prvek v poli je minimem
+    int posMax = 0;
+    int posMin = 0;
+
+    for (int i = 1; i < n; i++)
+    {
+        if(myRandNumbs[i] > max)
+        {
+            max = myRandNumbs[i];
+            posMax = i;
+        }
+        if(myRandNumbs[i] < min)
+        {
+            min = myRandNumbs[i];
+            posMin = i;
+        }
+    }
+
+    Console.WriteLine();
+    Console.WriteLine("================================================");
+    Console.WriteLine($"Maximum: {max}");
+    Console.WriteLine($"Pozice prvního maxima: {posMax}");
+    Console.WriteLine($"Minimum: {min}");
+    Console.WriteLine($"Pozice prvního minima: {posMin}");
+    Console.WriteLine("================================================");
+    Console.WriteLine();
+
+
+
 
 
      //dotaz směrem k uživateli na opkování
