@@ -110,8 +110,57 @@ while(again.ToLower() == "a")
     Console.WriteLine();
 
 
+    if (max >= 3)
+    {
+        // vnejsi cyklus ridi vykreslovani jednotlivych radku
+        for(int i = 0; i < max; i++)
+        {
+            // budeme vykreslovat
+            int spaces = 0;
+            int stars = 0;
+
+            if(i < max / 2)
+            {
+                spaces = i;
+                stars = max - (2 + i);
+            }
+            else
+            {
+                // TO DO samestatne
+                // urcit hvezdicky a mezery
+                // bude nutne resit zda je mas liche a nebo sude
+
+            }
+
+            //vykresleni uvodnich mezer
+
+            for(int sp = 0; sp < spaces; sp++)
+            {
+                Console.Write(" ");
+            }
 
 
+
+            //vykresleni hvezdicek
+
+            for(int st = 0; st < stars; st++)
+            {
+                Console.Write("*");
+            }
+
+            Console.WriteLine();
+
+        }
+       
+
+    }
+    else
+    {
+        // nebudeme vykreslovat
+        Console.WriteLine("Maximum je menší než 3 => obrazec se nevykreslí.");
+    }
+
+     //konec konkrétního jádra algoritmu
 
      //dotaz směrem k uživateli na opkování
     Console.WriteLine();
