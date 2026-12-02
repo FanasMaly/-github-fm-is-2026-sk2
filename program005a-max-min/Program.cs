@@ -122,13 +122,15 @@ while(again.ToLower() == "a")
             if(i < max / 2)
             {
                 spaces = i;
-                stars = max - (2 + i);
+                stars = max - (2 * i);
             }
             else
             {
-                // TO DO samestatne
+                // TO DO samostatne
                 // urcit hvezdicky a mezery
                 // bude nutne resit zda je mas liche a nebo sude
+                spaces = max - i - 1;
+                stars = 2 * (i - max / 2) + 2;
 
             }
 
